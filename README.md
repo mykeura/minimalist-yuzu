@@ -4,7 +4,7 @@ A minimal Chrome theme in a fresh, citrus palette, by Miguel Euraque.
 
 A soft yellow-green frame, a pale lime toolbar and new tab page, and neutral gray text. The palette is the bright, citrusy green of yuzu, fresh and a little zesty.
 
-![Minimalist Yuzu Theme Preview](images/preview.png)
+![Minimalist Yuzu Theme Preview](images/preview.jpg)
 
 ![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg?style=flat-square)
 
