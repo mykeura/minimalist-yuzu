@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "version": "2.6.1",
+  "version": "2.6.2",
   "name": "Minimalist Yuzu",
-  "description": "Minimalist Yuzu by mykeura",
+  "description": "A minimal Chrome theme: yellow-green frame, pale lime surfaces, neutral gray text.",
   "author": "Miguel Euraque",
   "theme": {
     "colors": {
